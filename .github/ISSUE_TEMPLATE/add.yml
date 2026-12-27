@@ -1,0 +1,21 @@
+name: ➕ زيد فيديو
+description: عمر الخانات واضغط Create
+title: "فيديو جديد"
+body:
+  - type: input
+    id: title
+    attributes: { label: العنوان }
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes: { label: رابط يوتيوب }
+    validations: { required: true }
+  - type: dropdown
+    id: type
+    attributes: { label: النوع, options: [فيلم, مسلسل], default: 0 }
+  - type: input
+    id: duration
+    attributes: { label: المدة }
+  - type: input
+    id: desc
+    attributes: { label: القصة }
