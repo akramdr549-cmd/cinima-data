@@ -1,7 +1,6 @@
 name: Add video
 on: { issues: { types: [opened] } }
 permissions: { contents: write, issues: write, actions: write }
-concurrency: { group: add-${{ github.event.issue.number }} }
 jobs:
   add:
     # صاحب المستودع برك يقدر ينشر
